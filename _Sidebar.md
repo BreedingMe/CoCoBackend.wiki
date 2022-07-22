@@ -5,7 +5,7 @@
 * [Optional 사용](https://github.com/BreedingMe/CoCoBackend/wiki/Optional-%EC%82%AC%EC%9A%A9)
 * [로깅 적용](https://github.com/BreedingMe/CoCoBackend/wiki/%EB%A1%9C%EA%B9%85-%EC%A0%81%EC%9A%A9)
 * [예외 처리](https://github.com/BreedingMe/CoCoBackend/wiki/%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC)
-* [@Setter 사용하지 않기]()
+* [@Setter 사용하지 않기](https://github.com/BreedingMe/CoCoBackend/wiki/@Setter-%EC%82%AC%EC%9A%A9%ED%95%98%EC%A7%80-%EC%95%8A%EA%B8%B0)
 
 ### 팀 협업
 * [커밋 메시지 형식](https://github.com/BreedingMe/CoCoBackend/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%ED%98%95%EC%8B%9D)
